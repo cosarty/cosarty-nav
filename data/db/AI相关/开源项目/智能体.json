@@ -286,5 +286,11 @@
     "desc": "CrewAI 是一个用于协调角色扮演型自主 AI 代理的框架。通过促进协作智能，CrewAI 使代理能够无缝协作，共同应对复杂任务。",
     "url": "https://github.com/crewAIInc/crewAI",
     "icon": "https://crewai.com/favicon.ico"
+  },
+  {
+    "name": "langflow",
+    "desc": "Langflow 是用于构建和部署人工智能驱动的代理和工作流程的强大工具。",
+    "url": "https://www.langflow.org",
+    "icon": "https://www.langflow.org/favicon.ico"
   }
 ]
