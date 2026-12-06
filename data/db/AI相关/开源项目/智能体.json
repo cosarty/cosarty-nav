@@ -292,5 +292,17 @@
     "desc": "Langflow 是用于构建和部署人工智能驱动的代理和工作流程的强大工具。",
     "url": "https://www.langflow.org",
     "icon": "https://www.langflow.org/favicon.ico"
+  },
+  {
+    "name": "pydantic ai",
+    "desc": "代理、实时语音、图像生成、嵌入。每个模型、每个接口，都进行了端到端的类型化处理。",
+    "url": "https://pydantic.dev/docs/ai/overview/",
+    "icon": "https://pydantic.dev/docs/favicon.png"
+  },
+  {
+    "name": "langfuse",
+    "desc": "开源agent评估与可观测性",
+    "url": "https://langfuse.com/",
+    "icon": "https://langfuse.com/favicon.ico"
   }
 ]

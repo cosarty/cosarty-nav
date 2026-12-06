@@ -442,5 +442,17 @@
     "desc": "Expo 是一个基于 React Native 的开源框架和平台，用于快速构建可在 Android、iOS 和网页（Web）上原生运行的通用应用程序。它类似于 React 生态中的 Next.js，极大地简化了移动端开发流程",
     "url": "https://expo.dev",
     "icon": "https://static.expo.dev/static/brand/app-icon-512x512.png"
+  },
+  {
+    "name": "inngest",
+    "desc": "Inngest 是编排所有异步代码的最快方式。您可以将函数封装成多个步骤，以处理任何规模的任何事件。暂停、扇出、延迟、重试和 A/B 测试——只需一个 SDK，无需任何基础架构。",
+    "url": "https://www.inngest.com/",
+    "icon": "https://www.inngest.com/favicon-june-2025-dark.svg"
+  },
+  {
+    "name": "trigger",
+    "desc": "Trigger.dev 是一个用于使用 TypeScript 构建 AI 代理的开源平台。它支持长时间运行的任务，并具备重试机制、队列、AI 可观测性和弹性扩展能力。",
+    "url": "https://trigger.dev/",
+    "icon": "https://trigger.dev/favicon.ico"
   }
 ]

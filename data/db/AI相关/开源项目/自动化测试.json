@@ -16,5 +16,11 @@
     "desc": "使网站可供 AI 代理访问。提取交互元素并自动化浏览器交互。",
     "url": "https://browser-use.com/",
     "icon": "https://browser-use.com/favicon.ico"
+  },
+  {
+    "name": "strix",
+    "desc": "面向开发者的AI安全平台。",
+    "url": "https://www.strix.ai/",
+    "icon": "https://www.strix.ai/favicon.ico?favicon.0t2kwb3feyays.ico"
   }
 ]
