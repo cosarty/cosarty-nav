@@ -35,5 +35,17 @@
     "desc": "从爆款图片，到可复用 Prompt。",
     "url": "https://gpt-image2.canghe.ai",
     "icon": "https://gpt-image2.canghe.ai/favicon.png"
+  },
+  {
+    "name": "motion-prompt",
+    "desc": "264 个名称，涵盖动态图形、摄影、UI 组件、落地页、摄影、艺术风格以及幻灯片图表等领域，每个名称都附有动态示例。复制提示，即可获得相应的动态规范和参考实现。",
+    "url": "https://showheyohtaki.github.io/motion-prompt/",
+    "icon": "https://showheyohtaki.github.io/motion-prompt/assets/favicon.svg"
+  },
+  {
+    "name": "handraw-style",
+    "desc": "手绘风格编号画廊与双语提示词 Skill",
+    "url": "https://github.com/yang0/handraw-style",
+    "icon": "https://github.com/favicon.ico"
   }
 ]
